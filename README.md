@@ -31,7 +31,7 @@ I like finding out how things work, and building is how I learn. I'm at the star
 
 <p>
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=313rvjwnftjq4guskn43tku7wgye&redirect=true"><img width="52%" src="https://spotify-github-profile.kittinanx.com/api/view?uid=313rvjwnftjq4guskn43tku7wgye&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=true&bar_color=53b14f&bar_color_cover=false&mode=dark" alt="Spotify recently played" /></a>
-  <img width="43%" src="https://streak-stats.demolab.com?user=xtditom&theme=dark&background=121212&ring=53b14f&fire=53b14f&currStreakLabel=53b14f&hide_border=true" alt="xtditom's coding streak" />
+  <img width="43%" src="https://raw.githubusercontent.com/xtditom/xtditom/output/streak.svg" alt="xtditom's coding streak" />
 </p>
 
 <hr />
