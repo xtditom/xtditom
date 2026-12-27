@@ -13,6 +13,12 @@ jobs:
       - name: Clone repo
         uses: actions/checkout@v3
     
+      - name: Generate the streak card in './dist/'
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&theme=dark&background=121212&ring=53b14f&fire=53b14f&currStreakLabel=53b14f&hide_border=true
+          path: dist/streak.svg
+
       - name: Generate the snake files in './dist/'
         uses: Platane/snk@v3
         id: snake-gif
