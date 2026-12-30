@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Hi there, I'm Ditom Baroi Antu 👋</h1>
+<h1>Hola, I'm Ditom Baroi Antu 👋</h1>
 
 <p><b>18-year-old student from Dhaka, Bangladesh · Learning by building</b></p>
 
