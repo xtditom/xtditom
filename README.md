@@ -25,7 +25,7 @@ I like finding out how things work, and building is how I learn. I'm at the star
 
 <h3>🛠️ Toolkit & Interests</h3>
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,js,py,cs,kotlin,androidstudio,electron,git,github,cloudflare,linux,ubuntu,windows,discord,ps,ai,pr&perline=9" alt="HTML, CSS, JavaScript, Python, C#, Kotlin, Android Studio, Electron, Git, GitHub, Cloudflare, Linux, Ubuntu, Windows, Discord, Photoshop, Illustrator, Premiere Pro" /></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,js,py,cs,kotlin,androidstudio,vscode,git,github,cloudflare,linux,ubuntu,windows,discord,ps,ai,pr&perline=9" alt="HTML, CSS, JavaScript, Python, C#, Kotlin, Android Studio, VS Code, Git, GitHub, Cloudflare, Linux, Ubuntu, Windows, Discord, Photoshop, Illustrator, Premiere Pro" /></a>
 
 <h3>🎵 Spotify Plays &nbsp;·&nbsp; 🔥 Coding Streak</h3>
 
