@@ -35,6 +35,8 @@ I like finding out how things work, and building is how I learn. I'm at the star
   <a href="https://gitranks.com/profile/xtditom?b=1"><img src="https://gitranks.com/badge/user/xtditom/profile-card.svg" alt="xtditom's GitRanks profile card" /></a>
 </p>
 <p>
+  <a href="https://gitranks.com/profile/xtditom?b=1"><img src="https://gitranks.com/badge/user/xtditom/rank.svg" alt="xtditom's global star rank on GitRanks" /></a>
+  &nbsp;
   <a href="https://gitranks.com/profile/xtditom/country?b=1"><img src="https://gitranks.com/badge/user/xtditom/rank.svg?scope=country" alt="xtditom's star rank in Bangladesh on GitRanks" /></a>
 </p>
 
