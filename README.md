@@ -27,6 +27,19 @@ I like finding out how things work, and building is how I learn. I'm at the star
 
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,js,py,cs,kotlin,androidstudio,vscode,git,github,cloudflare,linux,ubuntu,windows,discord,ps,ai,pr&perline=9" alt="HTML, CSS, JavaScript, Python, C#, Kotlin, Android Studio, VS Code, Git, GitHub, Cloudflare, Linux, Ubuntu, Windows, Discord, Photoshop, Illustrator, Premiere Pro" /></a>
 
+<hr />
+
+<h3>🏆 GitRanks</h3>
+
+<p>
+  <a href="https://gitranks.com/profile/xtditom?b=1"><img src="https://gitranks.com/badge/user/xtditom/profile-card.svg" alt="xtditom's GitRanks profile card" /></a>
+</p>
+<p>
+  <a href="https://gitranks.com/profile/xtditom/country?b=1"><img src="https://gitranks.com/badge/user/xtditom/rank.svg?scope=country" alt="xtditom's star rank in Bangladesh on GitRanks" /></a>
+</p>
+
+<hr />
+
 <h3>🎵 Spotify Plays &nbsp;·&nbsp; 🔥 Coding Streak</h3>
 
 <p>
